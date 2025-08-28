@@ -5,10 +5,14 @@ import List from './compenents/List'
 import Form from './compenents/Form'
 import Images from './compenents/Images'
 import Home from './compenents/pages/Home'
+import { Route, Routes } from 'react-router-dom'
 function App() {
   return (
     <>
-    <Home />
+      <Routes>
+        <Route path='/' element={<Home />} />
+        <Route path='/' element={<Home />} />
+      </Routes>
     </>
   )
 }
